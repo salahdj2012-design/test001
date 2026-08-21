@@ -2,6 +2,8 @@ package hello;
 
 public class Greeter {
     public String sayHello() {
-        return "DevOps Project for AchiStar Technologies";
+// voici mon code : premier commit with git  
+  return "DevOps Project for AchiStar Technologies";
+		
     }
 }
